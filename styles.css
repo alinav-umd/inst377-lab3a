@@ -1,0 +1,21 @@
+div {
+    background-color: lightblue;
+    padding: 16px;
+}
+
+.red {
+    background-color: lightblue;
+    float: left;
+    width: 70%;
+}
+
+.blue {
+    background-color: lightpink;
+    float: right;
+    width: 20%;
+}
+
+.footer {
+    clear: both;
+    background-color: green;
+}
